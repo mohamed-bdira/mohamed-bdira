@@ -1,38 +1,44 @@
-# 👋 Hello, I'm Mohamed Bdira!
+![Mohamed Bdira](images/banner.png)
 
-### Full-Stack Engineer | UI/UX Designer | AI Enthusiast
+I’m a software engineer in Sousse, Tunisia. I build web platforms from the database to the dashboard, and synthesizers in real-time C++. I’m now studying for a second degree, in cybersecurity engineering.
 
-I am a disciplined developer driven by the intersection of robust backend architecture and seamless user experiences. With a background in competitive problem-solving and a scholarship-backed academic journey, I build scalable, AI-integrated web applications.
+**I’m open to software engineering roles, hybrid or remote:** back-end and full-stack, audio software, or security.
 
----
+**[See my portfolio](https://portfolio-md-lake.vercel.app/)**, where you can play my name as a synth.
 
-## 🛠️ Tech Stack
+## What I’ve built
 
-### 🎨 UI/UX & Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### [AI Code Reviewer](https://github.com/mohamed-bdira/Code-reviewer)
 
-### ⚙️ Backend & Logic
-![SpringBoot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+A GitHub App that reviews every pull request with Google Gemini and static analysis, then reports back as a status check that can block risky merges. I designed, built and deployed it as my graduation project at iMaxeam.
 
-### 🗄️ Database & Infrastructure
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+TypeScript, Express, MongoDB, React, Docker
 
-### 🤖 AI & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+### Cortexia
 
+A hybrid synthesizer plugin that plays additive, wavetable and FM sounds together in every note. It has a 32-slot modulation matrix, eight effects and 155 presets. I’m developing it under [Haramonics](https://github.com/Haramonics), my home for audio plugins.
 
+C++20, JUCE, CMake
 
+![Cortexia’s main window, with the additive engine on the left and the wavetable engine on the right](images/cortexia.png)
 
-## 🌐 Connect with Me
+### Overtonia
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-bdira/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mohamed.bdira25@gmail.com)
+A three-band compressor plugin that turns loud sounds down and quiet sounds up. In early development, also under Haramonics.
+
+C++20, JUCE
+
+## What I work with
+
+- **Web:** TypeScript, Node.js, Express, React, Tailwind CSS, MongoDB
+- **Audio:** C++, JUCE
+- **Mobile:** Flutter, Dart
+- **Also:** Java, Python, Docker, Git, Linux, GitHub Actions
+
+## Outside of code
+
+I produce music as Hara: future bass, melodic dubstep, pop punk, some house and future garage. It’s the reason I build audio plugins. Listen on [Spotify](https://open.spotify.com/artist/2Z5NGE4961SlbAKgNVzLaE) or [SoundCloud](https://soundcloud.com/hara_wav).
+
+## Get in touch
+
+Email [mohamed.bdira25@gmail.com](mailto:mohamed.bdira25@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/mohamed-bdira).
