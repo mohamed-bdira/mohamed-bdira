@@ -7,7 +7,6 @@ I’m a software engineer in Sousse, Tunisia. I build web platforms from the dat
 [![See my portfolio](images/button-portfolio.svg)](https://portfolio-md-lake.vercel.app/)
 [![Email me](images/button-email.svg)](mailto:mohamed.bdira25@gmail.com)
 [![LinkedIn](images/button-linkedin.svg)](https://www.linkedin.com/in/mohamed-bdira)
-[![Hara on Spotify](images/button-spotify.svg)](https://open.spotify.com/artist/2Z5NGE4961SlbAKgNVzLaE)
 
 ## What I’ve built
 
